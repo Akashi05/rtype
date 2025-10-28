@@ -1,0 +1,1 @@
+. "/home/berenger/G-CPP-500-COT-5-1-rtype-2/build/build/Release/generators/conanbuildenv-release-x86_64.sh"
